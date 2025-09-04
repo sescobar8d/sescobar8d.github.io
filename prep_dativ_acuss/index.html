@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Präpositionen: Akkusativ oder Dativ?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- 📍 Añade esto justo dentro del <body> al principio -->
+<nav class="top-nav">
+  <ul>
+    <li class="home-icon"><a href="../index.html">🏠</a></li>
+    <li><a href="../articulos/index.html">Artikel</a></li>
+    <li><a href="">Dat/Akk</a></li>
+    <li><a href="../Pronomen/index.html">Pers.Pronomen</a></li>
+  </ul>
+</nav>
+
+  <div class="container">
+    <h1>Präposition: Akkusativ oder Dativ?</h1>
+    <div id="prep-card" class="card">Ich gehe ____ den Park.</div>
+
+    <div class="buttons" id="case-options">
+      <button onclick="checkCase('Akk')">Akkusativ</button>
+      <button onclick="checkCase('Dat')">Dativ</button>
+    </div>
+
+    <div class="stats">
+      ✅ Richtig: <span id="correct">0</span> |
+      ❌ Falsch: <span id="wrong">0</span> |
+      🔥 Serie: <span id="streak">0</span>
+    </div>
+
+    <div class="extras">
+      <!--<button onclick="showExample()">📘 Beispiel anzeigen</button>-->
+      <button onclick="reset()">♻️ Zurücksetzen</button>
+    </div>
+
+    <div id="example" class="translation"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

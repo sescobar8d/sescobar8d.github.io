@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Artikeltrainer Deutsch B1</title>
+  <link rel="stylesheet" href="/articulos/style.css" />
+</head>
+<body>
+  <!-- 📍 Añade esto justo dentro del <body> al principio -->
+<nav class="top-nav">
+  <ul>
+    <li class="home-icon"><a href="../index.html">🏠</a></li>
+    <li><a href="">Artikel</a></li>
+    <li><a href="../prep_dativ_acuss/index.html">Dat/Akk</a></li>
+    <li><a href="../Pronomen/index.html">Pers.Pronomen</a></li>
+  </ul>
+</nav>
+
+  <div class="container">
+    <h1>Welcher Artikel passt?</h1>
+    <div id="mode-indicator" class="mode-indicator"></div>
+    <div id="card" class="card">Wort</div>
+
+    <div class="buttons">
+      <button class="article-der" onclick="checkAnswer('der')">der</button>
+      <button class="article-die" onclick="checkAnswer('die')">die</button>
+      <button class="article-das" onclick="checkAnswer('das')">das</button>
+    </div>
+
+    <div class="stats">
+      ✅ Richtig: <span id="correct">0</span> |
+      ❌ Falsch: <span id="wrong">0</span> |
+      🔥 Serie: <span id="streak">0</span>
+    </div>
+
+    <div class="extras">
+      <button onclick="showTranslation()">📘 Übersetzung anzeigen</button>
+      <button onclick="toggleReviewMode()">🔁 Nur falsche Wörter</button>
+      <button onclick="resetQuiz()">♻️ Zurücksetzen</button>
+    </div>
+
+    <div id="translation" class="translation"></div>
+  </div>
+
+  <script src="/articulos/script.js"></script>
+</body>
+</html>
