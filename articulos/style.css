@@ -122,11 +122,10 @@ body {
 /* Casa a la izquierda */
 .top-nav li.home-icon {
   position: absolute;
-  left: 20px;
+  left: 1px;
   top: 50%;
   transform: translateY(-50%);
 }
-
 /* Menú central */
 .top-nav ul {
   text-align: center;
